@@ -1,0 +1,399 @@
+```html
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Plugged In – Official Event</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--blue:#38e0ff;
+--pink:#ff3ca6;
+}
+
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#070714;
+color:white;
+overflow-x:hidden;
+}
+
+h1,h2,h3{
+font-family:'Orbitron',sans-serif;
+}
+
+/* NAV */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.5);
+backdrop-filter:blur(10px);
+z-index:999;
+}
+
+.nav-logo{
+height:55px;
+filter:drop-shadow(0 0 10px var(--blue));
+}
+
+.nav-links a{
+margin-left:20px;
+color:white;
+text-decoration:none;
+font-weight:600;
+}
+
+/* HERO */
+
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+position:relative;
+overflow:hidden;
+}
+
+.hero-video{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-1;
+filter:brightness(.35);
+}
+
+.hero-title{
+font-size:60px;
+text-shadow:0 0 20px rgba(56,224,255,.6);
+}
+
+.hero-sub{
+font-size:22px;
+margin:15px 0;
+}
+
+.countdown{
+font-size:30px;
+margin:20px 0;
+color:var(--pink);
+}
+
+.button{
+background:linear-gradient(45deg,var(--blue),var(--pink));
+padding:16px 36px;
+border-radius:40px;
+text-decoration:none;
+color:white;
+font-weight:600;
+box-shadow:0 0 20px rgba(255,60,166,.6);
+}
+
+/* SECTIONS */
+
+section{
+padding:100px 10%;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:rgba(255,255,255,.05);
+padding:25px;
+border-radius:20px;
+text-align:center;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 25px rgba(56,224,255,.3);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:15px;
+margin-bottom:15px;
+}
+
+/* MAP */
+
+.map{
+max-width:900px;
+margin:auto;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:60px 20px;
+background:#05050d;
+}
+
+footer a{
+margin:10px;
+color:white;
+text-decoration:none;
+}
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+.hero-title{
+font-size:40px;
+}
+
+.hero-sub{
+font-size:18px;
+}
+
+nav{
+flex-direction:column;
+gap:10px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+
+<nav>
+
+<img src="logo-pluggedin.png" class="nav-logo">
+
+<div class="nav-links">
+<a href="#home">Home</a>
+<a href="#lineup">Line Up</a>
+<a href="#artists">Artists</a>
+<a href="#info">Infos</a>
+<a href="#map">Map</a>
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<header id="home">
+
+<video autoplay muted loop playsinline class="hero-video">
+<source src="video.mp4" type="video/mp4">
+</video>
+
+<h1 class="hero-title">PLUGGED IN</h1>
+
+<p class="hero-sub">
+Hip Hop Event • Live Shows • Afterparty
+</p>
+
+<div id="countdown" class="countdown"></div>
+
+<a class="button" href="https://www.eventbrite.de/" target="_blank">
+Tickets kaufen
+</a>
+
+</header>
+
+<!-- LINEUP -->
+
+<section id="lineup">
+
+<h2>Line Up</h2>
+
+<div class="grid">
+
+<div class="card">Yung Vision</div>
+<div class="card">Dozett</div>
+<div class="card">Emo 538</div>
+<div class="card">Good News</div>
+<div class="card">Psycho64</div>
+<div class="card">LGEE</div>
+<div class="card">Beley</div>
+<div class="card">DJ Drehscheibe</div>
+
+</div>
+
+</section>
+
+<!-- ARTISTS -->
+
+<section id="artists">
+
+<h2>Artists</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="images/yung-vision.jpg">
+<h3>Yung Vision</h3>
+<p>Melodischer Deutschrap mit Emo und modernen Pop Einflüssen.</p>
+</div>
+
+<div class="card">
+<img src="images/dozett.jpg">
+<h3>Dozett</h3>
+<p>Punk trifft Rap mit Gitarren und roher Energie.</p>
+</div>
+
+<div class="card">
+<img src="images/psycho64.jpg">
+<h3>Psycho64</h3>
+<p>Techno Beats kombiniert mit Rap Performance.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- INFO -->
+
+<section id="info">
+
+<h2>Informationen</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Einlass</h3>
+<p>Event beginnt am Abend.</p>
+</div>
+
+<div class="card">
+<h3>Afterparty</h3>
+<p>DJ Drehscheibe startet ab 23 Uhr.</p>
+</div>
+
+<div class="card">
+<h3>Bar</h3>
+<p>Getränke während des gesamten Events.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- MAP -->
+
+<section id="map">
+
+<h2>Event Map</h2>
+
+<div class="map">
+
+<svg viewBox="0 0 900 500" width="100%" style="background:#1b1b2b;border-radius:20px">
+
+<!-- Parking -->
+<rect x="40" y="180" width="170" height="130" fill="#ff3ca6" rx="20"/>
+<text x="80" y="250" fill="white" font-size="22">Parking</text>
+
+<!-- Ticket Check -->
+<rect x="230" y="200" width="140" height="90" fill="#ffaa00" rx="15"/>
+<text x="245" y="250" fill="black" font-size="16">Ticket Check</text>
+
+<!-- Halle -->
+<rect x="420" y="110" width="350" height="270" fill="#38e0ff" rx="25"/>
+<text x="515" y="140" fill="black" font-size="20">Hirschberghalle</text>
+
+<!-- Crowd -->
+<rect x="460" y="180" width="260" height="140" fill="#2e2e40" rx="20"/>
+<text x="550" y="260" fill="white" font-size="20">Crowd</text>
+
+<!-- Stage -->
+<rect x="520" y="140" width="140" height="40" fill="#111" rx="10"/>
+<text x="565" y="165" fill="white" font-size="14">Stage</text>
+
+<!-- DJ Booth -->
+<rect x="565" y="150" width="50" height="20" fill="#ff3ca6" rx="6"/>
+<text x="570" y="165" fill="white" font-size="9">DJ</text>
+
+<!-- Bar -->
+<rect x="700" y="210" width="90" height="80" fill="#00c853" rx="12"/>
+<text x="720" y="255" fill="white" font-size="16">Bar</text>
+
+<!-- Toiletten -->
+<rect x="700" y="310" width="90" height="60" fill="#3a86ff" rx="12"/>
+<text x="710" y="345" fill="white" font-size="16">WC</text>
+
+</svg>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<a href="https://www.instagram.com/pluggedin_events/" target="_blank">Instagram</a>
+<a href="https://www.tiktok.com/@pluggedin.events" target="_blank">TikTok</a>
+
+<p>© Plugged In Events</p>
+
+</footer>
+
+<script>
+
+const eventDate = new Date("2026-04-18T00:00:00").getTime();
+
+function updateCountdown(){
+
+const now = new Date().getTime();
+const distance = eventDate - now;
+
+if(distance <= 0){
+document.getElementById("countdown").innerHTML="EVENT STARTET!";
+return;
+}
+
+const days=Math.floor(distance/(1000*60*60*24));
+const hours=Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+const minutes=Math.floor((distance%(1000*60*60))/(1000*60));
+const seconds=Math.floor((distance%(1000*60))/1000);
+
+document.getElementById("countdown").innerHTML=
+days+" Tage "+hours+"h "+minutes+"m "+seconds+"s";
+
+}
+
+setInterval(updateCountdown,1000);
+updateCountdown();
+
+</script>
+
+</body>
+</html>
+```
